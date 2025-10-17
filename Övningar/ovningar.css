@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    background-image: url(e55AMG.jpeg);
+    background-size: cover;
+}
+
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 20px;
+}
+
+.box {
+    background-color: rgb(166, 168, 169);
+    padding: 40px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none; 
+    color: black;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.box:hover {
+    transform: scale(1.05); 
+    background-color: rgb(102, 103, 103);
+}
